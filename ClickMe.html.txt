@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kate</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #f7e9d7;
+            font-family: "Georgia", serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .letter {
+            width: 100%;
+            max-width: 480px;
+            background: #fffdf7;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.15);
+            border: 2px solid #f2d3b3;
+            position: relative;
+        }
+
+        .letter:before {
+            content: "";
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 110px;
+            height: 22px;
+            background: #ffb7c5;
+            border-radius: 12px;
+            box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: clamp(1.4rem, 4vw, 1.9rem);
+            color: #c45472;
+            text-align: center;
+            font-family: "Courier New", monospace;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: clamp(1rem, 4vw, 1.3rem);
+            color: #5a3b2d;
+            text-align: center;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="letter">
+        <h1>Dear Kate,</h1>
+        <p>You look beautiful today♡</p>
+    </div>
+</body>
+</html>
